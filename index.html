@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskMaster | Premium To-Do</title>
+    <meta name="description" content="A premium, aesthetically pleasing to-do application to manage your tasks with style.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="background-orb orb-1"></div>
+    <div class="background-orb orb-2"></div>
+
+    <main class="container">
+        <header>
+            <h1>TaskMaster</h1>
+            <p id="date-display">Today's Focus</p>
+        </header>
+
+        <div class="input-group">
+            <input type="text" id="task-input" placeholder="What needs to be done?" autocomplete="off">
+            <button id="add-btn" aria-label="Add Task"><i class="fas fa-plus"></i></button>
+        </div>
+
+        <div class="stats-container">
+            <div class="stat-item">
+                <span id="total-count">0</span>
+                <span class="stat-label">Total</span>
+            </div>
+            <div class="stat-item">
+                <span id="active-count">0</span>
+                <span class="stat-label">Active</span>
+            </div>
+            <div class="stat-item">
+                <span id="completed-count">0</span>
+                <span class="stat-label">Completed</span>
+            </div>
+        </div>
+
+        <ul id="task-list" class="task-list">
+            <!-- Tasks will be added here -->
+        </ul>
+
+        <div class="empty-state" id="empty-state">
+            <i class="fas fa-clipboard-check"></i>
+            <p>All cleared! Enjoy your day.</p>
+        </div>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
